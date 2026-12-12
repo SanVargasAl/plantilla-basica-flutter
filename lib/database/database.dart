@@ -3,6 +3,7 @@ import 'package:drift/drift.dart';
 import 'package:path/path.dart' as p;
 import 'package:drift/native.dart';
 import 'package:path_provider/path_provider.dart';
+// Para crear database.g.dart y evitar que te de error, utiliza " flutter packages pub run build_runner build " en la terminal
 part 'database.g.dart';
 
 class Productos extends Table{ //Cambiar Productos por lo que se te pida
